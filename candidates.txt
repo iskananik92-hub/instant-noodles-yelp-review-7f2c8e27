@@ -1,0 +1,21 @@
+Candidates (each single line, star rating folded in, character count exact):
+
+1. [139 chars] ★★☆☆☆ Third packet this week, boiled at 2:07 a.m. for an essay due at nine — he calls me dinner, but I'm really the only deadline he's met.
+2. [142 chars] ★☆☆☆☆ Boiled at 2:13 a.m. in the unwashed mug again; five stars for loyalty, one for a man who treats sleep like an optional seasoning packet.
+3. [151 chars] ★★★☆☆ He boiled me at 2 a.m., ate from the pot, and whispered 'last one' for the fourth night running — generous portions, terrible long-term planning.
+4. [143 chars] ★☆☆☆☆ Would not recommend: at 2:47 a.m. he chose me over bed, then blamed the salt packet when the assignment due at nine still wasn't started.
+5. [147 chars] ★★☆☆☆ Great crunch, poor host: third night this week he boiled me at 2 a.m., skipped the vegetables, and called scrolling until sunrise 'research.'
+6. [134 chars] ★★★★☆ Almost perfect customer — boils me at 2:04 a.m., eats straight from the pot, and only cries after the seasoning packet is empty.
+
+Pairwise comparison (specificity / mechanism / twist / noodle's-eye voice / clean landing):
+
+- 1 vs 2: Both specific (2:07/third packet vs 2:13/unwashed mug). 2's sleep-as-seasoning twist is neat but explains itself; 1's mechanism (essay due at nine) sets up a sharper final turn. 1 wins on twist and landing.
+- 1 vs 3: 3 has warm Yelp phrasing ("generous portions") but its ending is a general judgment, not a second twist. 1's "only deadline he's met" reframes everything before it. 1 wins.
+- 1 vs 4: 4 is the closest rival — concrete time, assignment, blame-the-salt-packet turn. But 4's twist blames an object; 1's twist indicts the person's whole week in fewer words. 1 wins on voice and economy.
+- 1 vs 5: 5's "scrolling until sunrise 'research'" is funny but drifts from the noodle's-eye view into general student satire. 1 stays inside the packet. 1 wins on voice.
+- 1 vs 6: 6 is sweet and specific, but four stars softens the review and crying-after-seasoning is a softer landing. 1's two stars plus deadline twist is more Yelp and more final. 1 wins.
+- Among the rest: 4 > 2 > 5 > 3 > 6, mainly on twist sharpness; 6 is charming but least like a complaint review.
+
+Pick: candidate 1 (139 characters).
+★★☆☆☆ Third packet this week, boiled at 2:07 a.m. for an essay due at nine — he calls me dinner, but I'm really the only deadline he's met.
+Why: one concrete detail cluster (third packet, 2:07 a.m., essay due at nine), a clear mechanism (he boils noodles instead of sleeping/working), and a second twist in the final words ("the only deadline he's met") that turns dinner into evidence. Clean landing well inside 1-199 characters.
