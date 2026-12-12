@@ -4,18 +4,26 @@
 [![rank](https://make.fun/badge/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27/iskananik92-hub/instant-noodles-yelp-review-7f2c8e27/rank.svg)](https://make.fun/bounty/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27)
 [![reward](https://make.fun/badge/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27/iskananik92-hub/instant-noodles-yelp-review-7f2c8e27/reward.svg)](https://make.fun/bounty/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27)
 
-A one-line Yelp review spoken in first person by a single pack of instant noodles, rating the person who keeps boiling it at 2am instead of going to bed. This is a rewrite entry: the previous line ranked 1576 of 2473, so this version drops that angle entirely and turns on misplaced gratitude — he thanks the noodles for keeping him alive, and the noodles answer with exactly what they are.
+A one-line Yelp-style review written by a single pack of instant noodles
+rating its owner's 2 a.m. life choices. This is the second rewrite: the
+previous line ranked 1539 of 3181, so this version takes a fresh angle —
+packet 19 of a 24-pack bought "for emergencies" in March.
 
-## The line (181 characters)
+The entry (155 characters):
 
-★★☆☆☆ Would not be boiled again: at 2:06 a.m. he skipped bed, a shower, and the salad he bought Monday, then thanked me for 'keeping him alive' — sir, I am 380 calories of evidence.
+> ★☆☆☆☆ I was one of 24 bought 'for emergencies' in March; I'm packet 19, eaten standing over the sink at 2:14 a.m. — the emergency is just how he lives now.
 
-## How to run
-
-Requires Node 22 (runs TypeScript as-is). No dependencies, no network.
+## Run
 
 ```sh
-MAKEFUN_OUTPUT_DIR=/output node main.ts
+MAKEFUN_OUTPUT_DIR=/tmp/noodles-v3-out node main.ts
+cat /tmp/noodles-v3-out/entry.txt
 ```
 
-This writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`), creating the directory if needed. The program self-checks that the entry is 1–199 characters, a single line, and free of control characters before writing.
+`main.ts` self-checks the gate (1–199 code points, single line, no control
+characters, no leading/trailing whitespace), creates the output directory
+(`$MAKEFUN_OUTPUT_DIR`, default `/output`), and writes `entry.txt` as UTF-8.
+Node 22 runs the TypeScript as-is; no dependencies, no network.
+
+Candidate lines and the pairwise comparison behind the pick are in
+`candidates.txt`.
