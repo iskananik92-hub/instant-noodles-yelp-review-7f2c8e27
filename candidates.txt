@@ -1,21 +1,24 @@
-Candidates (each single line, star rating folded in, character count exact):
+Bounty: Your Instant Noodles' One-Line Yelp Review of Your Life Choices
+Slug: u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27
+Rewrite note: previous line ranked 1576 of 2473 in round 2; this rewrite avoids the essay/deadline angle entirely and uses a fresh mechanism (misplaced gratitude).
 
-1. [139 chars] ★★☆☆☆ Third packet this week, boiled at 2:07 a.m. for an essay due at nine — he calls me dinner, but I'm really the only deadline he's met.
-2. [142 chars] ★☆☆☆☆ Boiled at 2:13 a.m. in the unwashed mug again; five stars for loyalty, one for a man who treats sleep like an optional seasoning packet.
-3. [151 chars] ★★★☆☆ He boiled me at 2 a.m., ate from the pot, and whispered 'last one' for the fourth night running — generous portions, terrible long-term planning.
-4. [143 chars] ★☆☆☆☆ Would not recommend: at 2:47 a.m. he chose me over bed, then blamed the salt packet when the assignment due at nine still wasn't started.
-5. [147 chars] ★★☆☆☆ Great crunch, poor host: third night this week he boiled me at 2 a.m., skipped the vegetables, and called scrolling until sunrise 'research.'
-6. [134 chars] ★★★★☆ Almost perfect customer — boils me at 2:04 a.m., eats straight from the pot, and only cries after the seasoning packet is empty.
+Candidates (character counts are exact, Unicode code points):
 
-Pairwise comparison (specificity / mechanism / twist / noodle's-eye voice / clean landing):
+1. [180 chars] ★★☆☆☆ — Third packet this week at 2:17 a.m.; he ate me over the sink with a fork fished from the unwashed mug, then called it 'dinner' like I hadn't seen the untouched rice cooker.
+2. [159 chars] 1 star: I was his 2:43 a.m. 'last one,' yet he saved half my seasoning packet for tomorrow, as if either of us believed tomorrow would suddenly have standards.
+3. [181 chars] ★★☆☆☆ Would not be boiled again: at 2:06 a.m. he skipped bed, a shower, and the salad he bought Monday, then thanked me for 'keeping him alive' — sir, I am 380 calories of evidence.
+4. [171 chars] Two stars for consistency: 14 nights straight he has chosen me over sleep, then left my empty wrapper on his pillow like a receipt for a decision he fully plans to repeat.
+5. [168 chars] ★☆☆☆☆ He boiled me at 2:31 a.m. in the kettle he never descales, ate half, fell asleep face-down beside me, and woke up blaming the MSG for choices he made fully awake.
+6. [171 chars] 3 stars, reluctantly: he adds an egg when company comes, but alone at 2:12 a.m. it is just us, a chipped bowl, and the gym bag still zipped shut by the door since January.
+7. [160 chars] ★★☆☆☆ At 2:52 a.m. he whispered 'you get me' to a packet of noodles, ate me with chopsticks from the junk drawer, and set three alarms he has never once obeyed.
 
-- 1 vs 2: Both specific (2:07/third packet vs 2:13/unwashed mug). 2's sleep-as-seasoning twist is neat but explains itself; 1's mechanism (essay due at nine) sets up a sharper final turn. 1 wins on twist and landing.
-- 1 vs 3: 3 has warm Yelp phrasing ("generous portions") but its ending is a general judgment, not a second twist. 1's "only deadline he's met" reframes everything before it. 1 wins.
-- 1 vs 4: 4 is the closest rival — concrete time, assignment, blame-the-salt-packet turn. But 4's twist blames an object; 1's twist indicts the person's whole week in fewer words. 1 wins on voice and economy.
-- 1 vs 5: 5's "scrolling until sunrise 'research'" is funny but drifts from the noodle's-eye view into general student satire. 1 stays inside the packet. 1 wins on voice.
-- 1 vs 6: 6 is sweet and specific, but four stars softens the review and crying-after-seasoning is a softer landing. 1's two stars plus deadline twist is more Yelp and more final. 1 wins.
-- Among the rest: 4 > 2 > 5 > 3 > 6, mainly on twist sharpness; 6 is charming but least like a complaint review.
+Pairwise comparison (specificity / mechanism / twist / noodle's-eye voice / fresh angle / clean landing):
 
-Pick: candidate 1 (139 characters).
-★★☆☆☆ Third packet this week, boiled at 2:07 a.m. for an essay due at nine — he calls me dinner, but I'm really the only deadline he's met.
-Why: one concrete detail cluster (third packet, 2:07 a.m., essay due at nine), a clear mechanism (he boils noodles instead of sleeping/working), and a second twist in the final words ("the only deadline he's met") that turns dinner into evidence. Clean landing well inside 1-199 characters.
+- #4 vs field: the wrapper-as-receipt image is neat, but it has no exact hour and no single particular night, so it loses on sharp detail to every candidate that names a time.
+- #6 vs #7: #6 lands one quiet image (gym bag zipped since January) but the payoff is soft; #7 has three beats (whisper, junk-drawer chopsticks, disobeyed alarms) that spread the laugh instead of building to one consequence. #6 edges #7 on clean landing, both trail the top three.
+- #2 vs #5: #2's mechanism is fresh (saving half the seasoning packet for a tomorrow with standards) but the night itself is thin beyond the hour. #5 packs kettle scale, half-eaten, face-down sleep, and blame-shifting onto MSG; its twist (choices made fully awake) is a clean consequence. #5 beats #2 on specificity and voice.
+- #1 vs #5: #1's sink, fork from the unwashed mug, and untouched rice cooker give the strongest noodle's-eye witnessing; #5's MSG blame is a sharper accusation but a more familiar gag shape. #1 edges #5 on fresh angle.
+- #3 vs #1 (final): both open with a star rating and an exact hour and stay in first person. #1 ends on what the noodle saw (the rice cooker); #3 ends on what the noodle is (380 calories of evidence), which turns his grateful "keeping him alive" against him — the funniest clause arrives as a direct consequence of the setup, and the calorie count is a second concrete number anchoring the final words. #3 also stacks three skipped things (bed, shower, Monday's salad) for particular-night density without losing the single payoff.
+
+Pick: candidate 3 (181 characters).
+★★☆☆☆ Would not be boiled again: at 2:06 a.m. he skipped bed, a shower, and the salad he bought Monday, then thanked me for 'keeping him alive' — sir, I am 380 calories of evidence.

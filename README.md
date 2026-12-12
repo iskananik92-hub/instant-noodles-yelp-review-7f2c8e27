@@ -4,15 +4,18 @@
 [![rank](https://make.fun/badge/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27/iskananik92-hub/instant-noodles-yelp-review-7f2c8e27/rank.svg)](https://make.fun/bounty/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27)
 [![reward](https://make.fun/badge/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27/iskananik92-hub/instant-noodles-yelp-review-7f2c8e27/reward.svg)](https://make.fun/bounty/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27)
 
-A one-line Yelp-style review spoken by a single pack of instant noodles about the person who keeps boiling it at 2am instead of going to bed. `main.ts` (Node 22+, TypeScript as-is, no dependencies, no network) writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt`, defaulting to `/output/entry.txt`, after a self-check against the 1-199 character single-line gate. Draft candidates and the pairwise comparison live in `candidates.txt`.
+A one-line Yelp review spoken in first person by a single pack of instant noodles, rating the person who keeps boiling it at 2am instead of going to bed. This is a rewrite entry: the previous line ranked 1576 of 2473, so this version drops that angle entirely and turns on misplaced gratitude — he thanks the noodles for keeping him alive, and the noodles answer with exactly what they are.
 
-## The line (139 characters)
+## The line (181 characters)
 
-> ★★☆☆☆ Third packet this week, boiled at 2:07 a.m. for an essay due at nine — he calls me dinner, but I'm really the only deadline he's met.
+★★☆☆☆ Would not be boiled again: at 2:06 a.m. he skipped bed, a shower, and the salad he bought Monday, then thanked me for 'keeping him alive' — sir, I am 380 calories of evidence.
 
 ## How to run
 
+Requires Node 22 (runs TypeScript as-is). No dependencies, no network.
+
 ```sh
 MAKEFUN_OUTPUT_DIR=/output node main.ts
-cat /output/entry.txt
 ```
+
+This writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`), creating the directory if needed. The program self-checks that the entry is 1–199 characters, a single line, and free of control characters before writing.
